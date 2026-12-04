@@ -1,0 +1,21 @@
+[project]
+name = "kafka-airflow"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "zafar", email = "zafarazzam.syed123@gmail.com" }
+]
+requires-python = ">=3.14"
+dependencies = [
+    "apache-airflow==3.4.0",
+    "apache-airflow-providers-apache-kafka>=3.0.0",
+    "requests>=2.34.2",
+]
+
+[project.scripts]
+kafka-airflow = "kafka_airflow:main"
+
+[build-system]
+requires = ["uv_build>=0.13.10,<0.14.0"]
+build-backend = "uv_build"

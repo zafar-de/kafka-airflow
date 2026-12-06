@@ -1,7 +1,7 @@
 import json
 import uuid
 import requests
-from pendulum import datetime
+from datetime import datetime
 from airflow.decorators import dag, task
 from airflow.providers.apache.kafka.operators.produce import ProduceToTopicOperator
 
@@ -33,7 +33,7 @@ def fetch_and_format_messages(api_url: str, query_params: dict):
 
 @dag(
     dag_id="api_to_kafka_producer",
-    start_date=datetime(2026, 12, 4),
+    start_date=datetime(2026, 12, 6),
     schedule="@hourly",
     catchup=False,
     tags=["kafka", "ingestion", "api"],

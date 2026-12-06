@@ -1129,6 +1129,7 @@ source = { editable = "." }
 dependencies = [
     { name = "apache-airflow" },
     { name = "apache-airflow-providers-apache-kafka" },
+    { name = "pendulum" },
     { name = "requests" },
 ]
 
@@ -1136,6 +1137,7 @@ dependencies = [
 requires-dist = [
     { name = "apache-airflow", specifier = "==3.4.0" },
     { name = "apache-airflow-providers-apache-kafka", specifier = ">=3.0.0" },
+    { name = "pendulum", specifier = ">=3.3.0" },
     { name = "requests", specifier = ">=2.34.2" },
 ]
 
